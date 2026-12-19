@@ -1,0 +1,46 @@
+NumPy 2.3.5
+Constructed C_N = 4.339651761954e-16, maximum component error = 3.330669073875e-16
+Q = 2, t = 0.05, optimized C_N^2 = 1.074530139107e-04
+Q = 2, t = 0.04, optimized C_N^2 = 1.058950215046e-04
+Q = 3, t = 0.05, optimized C_N^2 = 8.622847808902e-05
+Q = 3, t = 0.04, optimized C_N^2 = 8.545187579428e-05
+n=   0 C_N=0.141970437 control=0.142141914
+  counts by class, columns for 0,1,2,3 zero coordinates:
+[[512   0   0   0]
+ [512   0   0   0]
+ [512   0   0   0]]
+  % on boundary: [0. 0. 0.]
+  % at apex: [0. 0. 0.]
+n=  20 C_N=0.0908599394 control=0.0512933584
+  counts by class, columns for 0,1,2,3 zero coordinates:
+[[180 185 111  36]
+ [  7  70 182 253]
+ [  3  57 191 261]]
+  % on boundary: [64.84375   98.6328125 99.4140625]
+  % at apex: [ 7.03125   49.4140625 50.9765625]
+n=  80 C_N=0.0493462391 control=0.0136523242
+  counts by class, columns for 0,1,2,3 zero coordinates:
+[[ 22 109 181 200]
+ [  0  10 116 386]
+ [  0   7 118 387]]
+  % on boundary: [ 95.703125 100.       100.      ]
+  % at apex: [39.0625    75.390625  75.5859375]
+n= 400 C_N=0.00553285347 control=0.0133654275
+  counts by class, columns for 0,1,2,3 zero coordinates:
+[[  0  34 145 333]
+ [  0   0  33 479]
+ [  0   1  52 459]]
+  % on boundary: [100. 100. 100.]
+  % at apex: [65.0390625 93.5546875 89.6484375]
+n=1600 C_N=0.000376808405 control=0.013352758
+  counts by class, columns for 0,1,2,3 zero coordinates:
+[[  0   0  50 462]
+ [  0   0  15 497]
+ [  0   0  25 487]]
+  % on boundary: [100. 100. 100.]
+  % at apex: [90.234375  97.0703125 95.1171875]
+At n=1600, columns: C_N, control C_N, control minimum preactivation (all steps), then the three apex fractions
+minima [3.33923144e-04 1.31036375e-02 5.09949740e-04 8.92578125e-01
+ 9.57031250e-01 9.43359375e-01]
+maxima [3.81260921e-04 1.35253079e-02 6.97888568e-04 9.04296875e-01
+ 9.74609375e-01 9.58984375e-01]
